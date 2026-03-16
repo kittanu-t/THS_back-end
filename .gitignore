@@ -5,3 +5,5 @@
 *.csv
 
 index_store
+
+__pycache__/

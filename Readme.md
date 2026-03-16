@@ -151,7 +151,7 @@ Classifies a single Thai text.
 
 ```json
 {
-  "text": "พม่ามาแย่งงานคนไทยหมดแล้ว",
+  "text": "พม่าแม่งมาแย่งงานหมดเลย",
   "top_k": 3
 }
 ```

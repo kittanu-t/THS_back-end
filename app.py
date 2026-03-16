@@ -79,7 +79,7 @@ def retrieve(text: str, k: int) -> list[dict]:
 SYSTEM = "You are a Thai language expert."
 
 def build_prompt(text_a: str, examples: list[dict]) -> str:
-    answer_map = {1: "B", 0: "A"}
+    answer_map = {1: "A", 0: "B"}
     shots = "\n\n".join(
         f'Text A: "{ex["text_a"]}"\nText B: "{ex["text_b"]}"\nAnswer: {answer_map[ex["label"]]}'
         for ex in examples
@@ -126,9 +126,9 @@ def call_llm(prompt: str) -> str:
 
 def parse(raw: str) -> tuple[str, float]:
     c = raw.strip().upper()
-    if c.startswith("B"):
-        return "HATE", 0.95
     if c.startswith("A"):
+        return "HATE", 0.95
+    if c.startswith("B"):
         return "NON_HATE", 0.95
     return "UNKNOWN", 0.0
 
