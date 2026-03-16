@@ -1,0 +1,7 @@
+.env
+
+.venv/
+
+*.csv
+
+index_store

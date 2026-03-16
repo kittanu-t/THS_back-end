@@ -1,0 +1,9 @@
+.env
+.env.example
+*.csv
+*.ipynb
+__pycache__
+*.pyc
+.git
+build_index.py
+rag_thai_hate_speech*.py
