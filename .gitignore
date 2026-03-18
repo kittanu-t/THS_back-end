@@ -7,3 +7,14 @@
 index_store
 
 __pycache__/
+
+node_modules/
+
+.next/
+out/
+
+.env.local
+.env*.local
+
+.DS_Store
+Thumbs.db
